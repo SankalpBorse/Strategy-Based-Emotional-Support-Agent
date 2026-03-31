@@ -1,0 +1,11 @@
+{
+  "model": "distilbert-base-uncased",
+  "task": "emotional_support_strategy_prediction",
+  "num_labels": 10,
+  "max_length": 256,
+  "window_k": 3,
+  "session_threshold": 0.2,
+  "best_val_macro_f1": 0.2615,
+  "test_accuracy": 0.4369,
+  "test_macro_f1": 0.2448
+}

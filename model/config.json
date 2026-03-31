@@ -1,0 +1,48 @@
+{
+  "activation": "gelu",
+  "architectures": [
+    "DistilBertForSequenceClassification"
+  ],
+  "attention_dropout": 0.3,
+  "dim": 768,
+  "dropout": 0.3,
+  "dtype": "float32",
+  "hidden_dim": 3072,
+  "id2label": {
+    "0": "Open question",
+    "1": "Approval",
+    "2": "Restatement",
+    "3": "Communication Skills",
+    "4": "Self-disclosure",
+    "5": "Interpretation",
+    "6": "Advisement",
+    "7": "Structuring the therapy",
+    "8": "Guiding the Pace and Depth of the Conversation",
+    "9": "Others"
+  },
+  "initializer_range": 0.02,
+  "label2id": {
+    "Open question": 0,
+    "Approval": 1,
+    "Restatement": 2,
+    "Communication Skills": 3,
+    "Self-disclosure": 4,
+    "Interpretation": 5,
+    "Advisement": 6,
+    "Structuring the therapy": 7,
+    "Guiding the Pace and Depth of the Conversation": 8,
+    "Others": 9
+},
+  "max_position_embeddings": 512,
+  "model_type": "distilbert",
+  "n_heads": 12,
+  "n_layers": 6,
+  "pad_token_id": 0,
+  "problem_type": "single_label_classification",
+  "qa_dropout": 0.1,
+  "seq_classif_dropout": 0.2,
+  "sinusoidal_pos_embds": false,
+  "tie_weights_": true,
+  "transformers_version": "4.57.3",
+  "vocab_size": 30522
+}

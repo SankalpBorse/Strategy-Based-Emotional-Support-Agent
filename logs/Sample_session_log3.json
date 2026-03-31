@@ -1,0 +1,69 @@
+{
+  "session_id": 1,
+  "start_time": "2026-01-23T11:39:15.169053",
+  "problem": "I compare myself with everyone and feel bad about myself this has been a cycle",
+  "situation": "When I roam around collage I see many couples. And I compare myself with them how happy they are. They are ggetting experiance of being in a relationship and here I am single. Never had a girlfriend.",
+  "turns": [
+    {
+      "client_text": "I don't know how could I stop feeling sad about myself",
+      "emotion": "sadness",
+      "emotion_score": 3,
+      "delta": 0.0,
+      "session_state": "stagnating",
+      "strategy": "Self-disclosure",
+      "strategy_confidence": 0.2385,
+      "therapist_response": "It's completely understandable to feel that way. I've worked with many people who struggle with those same feelings of sadness and self-criticism, and it can be a really tough place to be. What does that sadness feel like for you right now?"
+    },
+    {
+      "client_text": "I feels like something is lacking in me",
+      "emotion": "disappointment",
+      "emotion_score": 3,
+      "delta": 0.0,
+      "session_state": "stagnating",
+      "strategy": "Open question",
+      "strategy_confidence": 0.3916,
+      "therapist_response": "What comes to mind when you think about that feeling of something being lacking?"
+    },
+    {
+      "client_text": "Like I cannot have this experiance of being in a relationship and being loved.",
+      "emotion": "disappointment",
+      "emotion_score": 3,
+      "delta": 0.0,
+      "session_state": "stagnating",
+      "strategy": "Open question",
+      "strategy_confidence": 0.4085,
+      "therapist_response": "What does that feeling of not being able to experience a relationship and love bring up for you?"
+    },
+    {
+      "client_text": "It brings up feeling of being loved and wanted.",
+      "emotion": "love",
+      "emotion_score": 0,
+      "delta": -1.0,
+      "session_state": "improving",
+      "strategy": "Interpretation",
+      "strategy_confidence": 0.3361,
+      "therapist_response": "It seems like the desire to feel loved and wanted is very strong for you. Perhaps when you experience that sadness, it's connected to a deep longing for those feelings of connection and validation."
+    },
+    {
+      "client_text": "Yes I guess its true. But its true for every human being right every one wants to feel loved.",
+      "emotion": "approval",
+      "emotion_score": 0,
+      "delta": -1.0,
+      "session_state": "improving",
+      "strategy": "Interpretation",
+      "strategy_confidence": 0.5164,
+      "therapist_response": "Yes, you're absolutely right, that desire to feel loved and wanted is a fundamental human need, and it's something that touches all of us. It seems that for you, when that need feels unmet, it can intensify that feeling of sadness and that sense of something being lacking. Perhaps the intensity of that longing, when it's not being fulfilled, is what makes the sadness feel so profound."
+    },
+    {
+      "client_text": "yes",
+      "emotion": "approval",
+      "emotion_score": 0,
+      "delta": -1.0,
+      "session_state": "improving",
+      "strategy": "Interpretation",
+      "strategy_confidence": 0.7041,
+      "therapist_response": "It sounds like you're really in touch with how deeply this unmet need for love and connection impacts you. Perhaps when that longing feels particularly strong, it can overshadow other parts of yourself, making it harder to see the value you already possess."
+    }
+  ],
+  "end_time": "2026-01-23T11:49:15.608403"
+}
